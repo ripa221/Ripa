@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+
+}
+
+.navbar {
+    width: 100%;
+    background-color: #eaaeb7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40%;
+    box-shadow: 0 80px 200px rgba(163, 55, 73, 0.4);
+
+}
+
+.logo {
+    margin-top: 12px;
+    margin-left: 20px;
+    font-size: 30px;
+    padding-bottom: 10px;
+    font-weight: bold;
+    color: #7a1e2c;
+    /* font-family:"Playfair Display"; */
+    font-family: 'Dancing Script', cursive;
+
+
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+
+}
+
+.nav li a {
+    text-decoration: none;
+    margin-right: 20px;
+    color: #3a1f25;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 3s ease;
+}
+
+li a:hover {
+    color: #c95367;
+
+}
+
+.hero {
+    height: 80vh;
+    width: 100vw;
+    background: linear-gradient(to right, #dc7c8f, #f8d7da);
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.inner {
+    text-align: center;
+    margin-right: 600px;
+    margin-top: 350px;
+    margin-left: 200px;
+}
+
+
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    color: #7a1e2c;
+    letter-spacing: 2px;
+    font-size: 65px;
+    white-space: nowrap;
+    background: linear-gradient(180deg, #b3284f, #7a4049); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+.bgp {
+    font-size: 25px;
+    font-weight: 500;
+    color: black;
+    margin-bottom: 50px;
+    letter-spacing: 1.5px;
+}
+
+.bgbtn {
+    background: linear-gradient(180deg, #d34b62, rgb(211, 125, 140));
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(201, 83, 103, 0.4);
+
+}
+
+.bgbtn:hover {
+    color: #2e0c13;
+    transform: translateY(-8px);
+}
+
