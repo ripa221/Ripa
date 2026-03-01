@@ -41,7 +41,7 @@ body {
     color: #3a1f25;
     font-weight: 600;
     font-size: 20px;
-    transition: 3s ease;
+    transition: 0.6s ease;
 }
 
 li a:hover {
@@ -61,8 +61,8 @@ li a:hover {
 .inner {
     text-align: center;
     margin-right: 600px;
-    margin-top: 350px;
-    margin-left: 200px;
+    margin-top: 180px;
+    margin-left: 150px;
 }
 
 
